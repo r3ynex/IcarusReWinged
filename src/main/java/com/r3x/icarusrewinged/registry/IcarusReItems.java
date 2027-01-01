@@ -46,6 +46,14 @@ public class IcarusReItems {
     public static final Item FEATHERED_PIVO_WINGS = register("feathered_pivo_wings",
             new CustomTextureWingItem("feathered_pivo", "feathered", false, 3, false, LEGENDARY, false, false, true, 0.0F, 0.0F));
 
+    // // // ------- GARGEN PACK
+
+    public static final Item FEATHERED_PALE_GARDEN_WINGS = register("feathered_pale_garden_wings",
+            new CustomTextureWingItem("feathered_pale_garden", "feathered", true, 5, false, LEGENDARY,false, true, false, 0.0F, 0.0F));
+    public static final Item FEATHERED_GLOW_BERRIES_WINGS = register("feathered_glow_berries_wings",
+            new CustomTextureWingItem("feathered_glow_berries", "feathered", true, 9, false,  LEGENDARY, false, true, false, 0.0F, 0.0F));
+
+
     // MEMBRANE
     public static final Item MEMBRANE_BONE_WINGS = register("membrane_bone_wings",
             new CustomTextureWingItem("membrane_bone", "leather", false, 4, false, LEGENDARY, false, false, false, 0.0F, 0.0F));
@@ -168,6 +176,16 @@ public class IcarusReItems {
             new CustomTextureWingItem("feathered_mossy_white", "feathered", false, Rarity.RARE, false, false, false, 0.0F, 0.0F));
     public static final Item FEATHERED_MOSSY_BLACK_WINGS = register("feathered_mossy_black_wings",
             new CustomTextureWingItem("feathered_mossy_black", "feathered", false, Rarity.RARE, false, false, false, 0.0F, 0.0F));
+
+    // // // ------- GARGEN PACK
+
+    public static final Item FEATHERED_WATERMELON_WINGS = register("feathered_watermelon_wings",
+            new CustomTextureWingItem("feathered_watermelon", "feathered", false, Rarity.RARE, true, false, false, 0.0F, 0.0F));
+    public static final Item CACTUS_WATERMELON_WINGS = register("feathered_cactus_wings",
+            new CustomTextureWingItem("feathered_cactus", "feathered", false, Rarity.RARE, false, false, false, 0.0F, 0.0F));
+    public static final Item FLOWERING_MEADOW_WINGS = register("feathered_flowering_meadow_wings",
+            new CustomTextureWingItem("feathered_flowering_meadow", "feathered", false, Rarity.RARE, false, false, false, 0.0F, 0.0F));
+
 
     // MEMBRANE
     public static final Item MEMBRANE_GRADIENT_PINK_WINGS = register("membrane_gradient_pink_wings",
