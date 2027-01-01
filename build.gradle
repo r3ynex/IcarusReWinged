@@ -120,7 +120,7 @@ tasks.named('remapJar') {
 tasks.register('copyToLauncher', Copy) {
 	dependsOn remapJar
 	from remapJar.archiveFile
-	into file("C:/Users/Administrator/AppData/Roaming/PrismLauncher/instances/IcarusRW-1.21.1-Fabrik/minecraft/mods")
+	into file("Y:/dev/IcarusReWinged/builds")
 }
 
 tasks.named('build') {
