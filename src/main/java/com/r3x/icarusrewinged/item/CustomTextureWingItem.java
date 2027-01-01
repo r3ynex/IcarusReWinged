@@ -22,7 +22,7 @@ public class CustomTextureWingItem extends WingItem {
     private final float modelOffsetZ;
     private final boolean pingPong;
 
-    // 1. Главный конструктор (Теперь принимает float modelOffsetY в конце)
+    // Main constructor
     public CustomTextureWingItem(String textureName, String modelType, boolean hasSecondLayer, int frames, boolean pingPong, Rarity rarity, boolean isSeparate, boolean isEmissive, boolean isTranslucent, float modelOffsetY, float modelOffsetZ) {
         super(DyeColor.WHITE, DyeColor.WHITE, WingItem.WingType.FEATHERED);
         this.textureName = textureName;
@@ -38,12 +38,12 @@ public class CustomTextureWingItem extends WingItem {
         this.modelOffsetZ = modelOffsetZ;
     }
 
-    // 2. Конструктор без анимации
+    // Without Animation
     public CustomTextureWingItem(String textureName, String modelType, boolean hasSecondLayer, Rarity rarity, boolean isSeparate, boolean isEmissive, boolean isTranslucent, float modelOffsetY, float modelOffsetZ) {
         this(textureName, modelType, hasSecondLayer, 1, false, rarity, isSeparate, isEmissive, isTranslucent, modelOffsetY, modelOffsetZ);
     }
 
-    // 3. Дефолтный конструктор (Смещение 0.0F по умолчанию)
+    // Default
     public CustomTextureWingItem(String textureName) {
         this(textureName, "feathered", false, 1, false, Rarity.COMMON, false, false, false, 0.0F, 0.0F);
     }
@@ -73,12 +73,12 @@ public class CustomTextureWingItem extends WingItem {
         }
     }
 
-    // Утилитарный метод, который автоматически определяет подпапку для первого слоя
+    // Utility for one-layer
     private String getLayer1Folder() {
         return (frames > 1) ? "entity/animated/" : "entity/";
     }
 
-    // Утилитарный метод, который автоматически определяет подпапку для второго (светящегося/дополнительного) слоя
+    // Utility for two-layer / emission
     private String getLayer2Folder() {
         if (isEmissive) {
             return (frames > 1) ? "entity/emission/animated/" : "entity/emission/";
@@ -86,9 +86,7 @@ public class CustomTextureWingItem extends WingItem {
         return (frames > 1) ? "entity/animated/" : "entity/";
     }
 
-    // ==========================================
-    // ТЕКСТУРНЫЕ СЛОИ (С АВТО-ПОДПАПКАМИ)
-    // ==========================================
+    // Texture Layers
     public ResourceLocation getCustomLayer1() {
         if (isSeparate) return new ResourceLocation("icarusrewinged", "textures/entity/empty_wings.png");
         if (frames > 1) return new ResourceLocation("icarusrewinged", "textures/" + getLayer1Folder() + textureName + "_" + getCurrentFrame() + ".png");

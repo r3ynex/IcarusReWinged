@@ -151,6 +151,8 @@ dependencies {
     implementation fg.deobf("maven.modrinth:HIuqnQpi:FMfO8Pme")
     ////////////
 
+    compileOnly fg.deobf("maven.modrinth:epic-fight:20.15.5-mc1.20.1-forge")
+
     // Example mod dependency with JEI - using fg.deobf() ensures the dependency is remapped to your development mappings
     // The JEI API is declared for compile time use, while the full JEI artifact is used at runtime
     // compileOnly fg.deobf("mezz.jei:jei-${mc_version}-common-api:${jei_version}")
@@ -233,7 +235,7 @@ tasks.withType(JavaCompile).configureEach {
 tasks.register('copyToLauncher', Copy) {
     dependsOn jar
     from jar.archiveFile
-    into file("C:/Users/Administrator/AppData/Roaming/PrismLauncher/instances/Icarus ReWinged Test/minecraft/mods")
+    into file("C:/Users/r3ynex/AppData/Roaming/PrismLauncher/instances/Embium/minecraft/mods")
 }
 
 tasks.named('build') {

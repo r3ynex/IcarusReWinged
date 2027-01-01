@@ -1,7 +1,6 @@
 package com.r3x.icarusrewinged.registry;
 
 import com.r3x.icarusrewinged.item.CustomTextureWingItem;
-import dev.cammiescorner.icarus.item.WingItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Rarity;
 import net.minecraftforge.eventbus.api.IEventBus;
@@ -12,6 +11,7 @@ import net.minecraftforge.registries.RegistryObject;
 import static com.r3x.icarusrewinged.IcarusReRarity.LEGENDARY;
 import static com.r3x.icarusrewinged.IcarusReRarity.MYTHIC;
 
+@SuppressWarnings("Deprecated")
 public class IcarusReItems {
     public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(ForgeRegistries.ITEMS, "icarusrewinged");
 
@@ -30,6 +30,14 @@ public class IcarusReItems {
             () -> new CustomTextureWingItem("feathered_sculk", "feathered", true, 3, false, LEGENDARY, false, true, false, 0.0F, 0.0F));
     public static final RegistryObject<Item> FEATHERED_PIVO_WINGS = ITEMS.register("feathered_pivo_wings",
             () -> new CustomTextureWingItem("feathered_pivo", "feathered", false, 3, false, LEGENDARY, false, false, true, 0.0F, 0.0F));
+
+    // // // ------- GARGEN PACK
+
+    public static final RegistryObject<Item> FEATHERED_PALE_GARDEN_WINGS = ITEMS.register("feathered_pale_garden_wings",
+            () -> new CustomTextureWingItem("feathered_pale_garden", "feathered", true, 5, false, LEGENDARY,false, true, false, 0.0F, 0.0F));
+    public static final RegistryObject<Item> FEATHERED_GLOW_BERRIES_WINGS = ITEMS.register("feathered_glow_berries_wings",
+            () -> new CustomTextureWingItem("feathered_glow_berries", "feathered", true, 9, false,  LEGENDARY, false, true, false, 0.0F, 0.0F));
+
 
     // MEMBRANE
     public static final RegistryObject<Item> MEMBRANE_BONE_WINGS = ITEMS.register("membrane_bone_wings",
@@ -154,6 +162,17 @@ public class IcarusReItems {
     public static final RegistryObject<Item> FEATHERED_MOSSY_BLACK_WINGS = ITEMS.register("feathered_mossy_black_wings",
             () -> new CustomTextureWingItem("feathered_mossy_black", "feathered", false, Rarity.RARE, false, false, false, 0.0F, 0.0F));
 
+
+    // // // ------- GARGEN PACK
+
+    public static final RegistryObject<Item> FEATHERED_WATERMELON_WINGS = ITEMS.register("feathered_watermelon_wings",
+            () -> new CustomTextureWingItem("feathered_watermelon", "feathered", false, Rarity.RARE, true, false, false, 0.0F, 0.0F));
+    public static final RegistryObject<Item> CACTUS_WATERMELON_WINGS = ITEMS.register("feathered_cactus_wings",
+            () -> new CustomTextureWingItem("feathered_cactus", "feathered", false, Rarity.RARE, false, false, false, 0.0F, 0.0F));
+    public static final RegistryObject<Item> FLOWERING_MEADOW_WINGS = ITEMS.register("feathered_flowering_meadow_wings",
+            () -> new CustomTextureWingItem("feathered_flowering_meadow", "feathered", false, Rarity.RARE, false, false, false, 0.0F, 0.0F));
+
+
     // MEMBRANE
     public static final RegistryObject<Item> MEMBRANE_GRADIENT_PINK_WINGS = ITEMS.register("membrane_gradient_pink_wings",
             () -> new CustomTextureWingItem("membrane_gradient_pink", "leather", false, Rarity.RARE, false, false, false, 0.0F, 0.0F));
@@ -198,6 +217,8 @@ public class IcarusReItems {
             () -> new CustomTextureWingItem("membrane_mossy_black", "leather", false, Rarity.RARE, false, false, false, 0.0F, 0.0F));
 
     // // RARE END
+
+
 
 
     public static void register(IEventBus eventBus) {
