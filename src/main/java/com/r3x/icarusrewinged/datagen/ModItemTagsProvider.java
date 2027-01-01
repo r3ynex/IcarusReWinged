@@ -23,8 +23,10 @@ public class ModItemTagsProvider extends ItemTagsProvider {
     protected void addTags(HolderLookup.Provider provider) {
 
         TagKey<Item> ICARUS_WINGS = ItemTags.create(ResourceLocation.fromNamespaceAndPath("icarus", "wings"));
+        TagKey<Item> ICARUS_MELTS = ItemTags.create(ResourceLocation.fromNamespaceAndPath("icarus", "melts"));
 
         var icarusBuilder = this.tag(ICARUS_WINGS);
+        var icarusBuilder2 = this.tag(ICARUS_MELTS);
 
         IcarusReItems.ITEMS.getEntries().forEach(registryObject -> {
             Item item = registryObject.get();
@@ -32,6 +34,7 @@ public class ModItemTagsProvider extends ItemTagsProvider {
             if (item != IcarusReItems.MOD_LOGO.get()) {
 
                 icarusBuilder.add(item);
+                icarusBuilder2.add(item);
             }
         });
     }

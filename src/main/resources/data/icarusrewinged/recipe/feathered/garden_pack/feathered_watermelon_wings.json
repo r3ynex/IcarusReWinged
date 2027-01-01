@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABA",
+    "CDC",
+    "C C"
+  ],
+  "key": {
+    "A": { "item": "minecraft:melon" },
+    "B": { "item": "minecraft:sugar" },
+    "C": { "item": "minecraft:melon_slice" },
+    "D": { "item": "minecraft:elytra" }
+  },
+  "result": {
+    "id": "icarusrewinged:feathered_watermelon_wings",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABA",
+    "CDC",
+    "C C"
+  ],
+  "key": {
+    "A": { "item": "minecraft:moss_block" },
+    "B": { "item": "minecraft:bee_nest" },
+    "C": { "item": "#minecraft:flowers" },
+    "D": { "item": "minecraft:elytra" }
+  },
+  "result": {
+    "id": "icarusrewinged:feathered_flowering_meadow_wings",
+    "count": 1
+  }
+}

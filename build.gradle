@@ -30,6 +30,17 @@ repositories {
     maven {
         url = "https://www.cursemaven.com"
     }
+    exclusiveContent {
+        forRepository {
+            maven {
+                name = "Modrinth"
+                url = "https://api.modrinth.com/maven"
+            }
+        }
+        filter {
+            includeGroup "maven.modrinth"
+        }
+    }
 }
 
 base {
@@ -126,6 +137,7 @@ dependencies {
     implementation "curse.maven:sparkweave-911456:6774230"
     implementation "curse.maven:curios-309927:6529130"
     implementation "curse.maven:caelus-308989:5694215"
+    compileOnly "maven.modrinth:epic-fight:21.18.0-mc1.21.1-neoforge"
 }
 
 // This block of code expands all declared replace properties in the specified resource targets.
@@ -181,7 +193,7 @@ idea {
 tasks.register('copyToLauncher', Copy) {
     dependsOn jar
     from jar.archiveFile
-    into file("C:/Users/Administrator/AppData/Roaming/PrismLauncher/instances/Icarus-ReWinged-Neo-Test/minecraft/mods")
+    into file("Y:/dev/IcarusReWinged/builds")
 }
 
 tasks.named('build') {
