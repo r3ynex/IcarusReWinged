@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABA",
+    "CDC",
+    "C C"
+  ],
+  "key": {
+    "A": { "item": "minecraft:glowstone_dust" },
+    "B": { "item": "minecraft:glow_lichen" },
+    "C": { "item": "minecraft:light_gray_wool" },
+    "D": { "item": "minecraft:elytra" }
+  },
+  "result": {
+    "id": "icarusrewinged:feathered_pale_garden_wings",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABA",
+    "CDC",
+    "C C"
+  ],
+  "key": {
+    "A": { "item": "minecraft:moss_block" },
+    "B": { "item": "minecraft:glowstone_dust" },
+    "C": { "item": "minecraft:glow_berries" },
+    "D": { "item": "minecraft:elytra" }
+  },
+  "result": {
+    "id": "icarusrewinged:feathered_glow_berries_wings",
+    "count": 1
+  }
+}
